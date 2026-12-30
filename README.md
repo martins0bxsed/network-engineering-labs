@@ -1,4 +1,4 @@
-Network Engineering Lab — Routing, Switching, Network Security & Troubleshooting
+**Network Engineering Lab — Routing, Switching, Network Security & Troubleshooting**
 
 This repository documents my hands-on Network Engineering labs and practical networking projects, focused on designing, configuring, implementing, securing, and troubleshooting computer networks using Cisco Packet Tracer and practical networking technologies. The projects demonstrate my understanding of enterprise networking concepts, network infrastructure design, IP addressing, routing and switching, traffic management, network security, and connectivity troubleshooting.
 
